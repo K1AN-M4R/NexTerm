@@ -53,5 +53,3 @@ def hash_menu():
 
     except (OSError, ValueError) as error:
         print(f"\nError: {error}")
-
-#daily-check
